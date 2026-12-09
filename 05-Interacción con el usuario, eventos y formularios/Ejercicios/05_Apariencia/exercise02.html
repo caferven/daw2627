@@ -26,7 +26,9 @@
     const counter = document.querySelector("#counter");
 
     bio.addEventListener("input", () => {
-      // TODO
+      const length = bio.value.length;
+      counter.textContent = `${length} / 100`;
+      counter.classList.toggle("warning", length >= 90);
     });
   </script>
 </body>
